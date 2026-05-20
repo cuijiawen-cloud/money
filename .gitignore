@@ -1,0 +1,12 @@
+# caches & runtime
+__pycache__/
+*.pyc
+.DS_Store
+run.log
+
+# scratch
+html_all/
+html/
+pdfs_all/
+zips/
+repo/
